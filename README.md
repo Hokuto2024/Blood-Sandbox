@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://github.com/Hokuto2024/Blood-Sandbox#readme"><kbd>　简体中文　</kbd></a>　<a href="https://github.com/Hokuto2024/Blood-Sandbox/blob/main/README.en.md"><kbd>　English　</kbd></a>
+</p>
+
+<p align="center">
   <img src="https://github.com/user-attachments/assets/2ef9a3f5-b711-4875-9ffd-3626de63df75" width="100" height="102" alt="血祭游戏徽章">
 </p>
 
