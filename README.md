@@ -4,7 +4,13 @@
 
 <h1 align="center">Blood（血祭）安卓APK 移植版</h1>
 
-Android 离线沙盒版。进入关卡后，点击屏幕右侧 **ALT 上方的「菜单」**，即可调整武器、时间和怪物玩法。
+## 游戏介绍
+
+《Blood》（血祭）是一款带有恐怖元素和黑色幽默的复古第一人称射击游戏。你将扮演从坟墓中醒来的凯勒布（Caleb），穿过墓地、疾驰的列车和阴森的嘉年华，用双管霰弹枪、炸药和巫毒娃娃对付邪教徒与亡灵，寻找通往下一关的出口。
+
+这个安卓离线沙盒版保留了闯关玩法，也能让你自由组合各种能力。试试暂停时间，把敌人聚到面前，打出一排悬停的炮弹，再让时间恢复流动。
+
+**打开沙盒菜单**　进入关卡后，点击屏幕右侧 **ALT 上方的「菜单」**，即可调整武器、时间和怪物玩法。
 
 [下载 Blood-Sandbox.apk（约 110 MB）](https://github.com/Hokuto2024/Blood-Sandbox/releases/download/v1.0.0-beta.1/Blood-Sandbox.apk) · [查看发布页](https://github.com/Hokuto2024/Blood-Sandbox/releases/tag/v1.0.0-beta.1)
 
