@@ -1,4 +1,8 @@
-# Blood-Sandbox
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2ef9a3f5-b711-4875-9ffd-3626de63df75" width="100" height="102" alt="血祭游戏徽章">
+</p>
+
+<h1 align="center">Blood（血祭）安卓APK 移植版</h1>
 
 Android 离线沙盒版。进入关卡后，点击屏幕右侧 **ALT 上方的「菜单」**，即可调整武器、时间和怪物玩法。
 
