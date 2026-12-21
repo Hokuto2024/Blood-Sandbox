@@ -16,7 +16,7 @@ Blood is a retro first-person shooter with a taste for horror and dark humor. Yo
 
 This offline Android edition adds sandbox controls to the campaign. Try stopping time, pulling enemies in front of you and firing a volley. Watch the shells hang in midair until you let time run again.
 
-**Open the sandbox menu** by tapping **菜单** above **ALT** on the right side of the screen. The in-game menu is in Chinese. Both language pages link to the same APK.
+**Open the sandbox menu** by tapping **Menu** above **ALT** on the right side of the screen. The game displays menu labels in Chinese. This guide uses their English translations. Both language pages link to the same APK.
 
 [Download Blood-Sandbox.apk (about 110 MB)](https://github.com/Hokuto2024/Blood-Sandbox/releases/download/v1.0.0-beta.1/Blood-Sandbox.apk) · [Release page](https://github.com/Hokuto2024/Blood-Sandbox/releases/tag/v1.0.0-beta.1)
 
@@ -24,25 +24,25 @@ This offline Android edition adds sandbox controls to the campaign. Try stopping
 
 ### v1.0.0-beta.1 · December 21, 2026 · First public beta
 
-The **菜单** button replaces **EXIT**. Select **传送到出口** to face the normal exit switch, then press **USE** when you want to finish the level. The port includes destinations for 25 maps. If there’s no room to land, you stay where you are.
+The **Menu** button replaces **EXIT**. Select **Teleport to Exit** to face the normal exit switch, then press **USE** when you want to finish the level. The port includes destinations for 25 maps. If there’s no room to land, you stay where you are.
 
-#### Weapons (武器强化)
+#### Weapons
 
 - Toggle rapid fire, 10× explosions, multishot, homing, heavy knockback and nuclear blasts.
 - Use the slider to fire 2–20 shells per volley. Explosions, homing and knockback apply to the extra shells fired with your primary attack.
 
-#### Time and abilities (时间与能力)
+#### Time and abilities
 
 - Choose normal speed, time stop or 10% slow motion. You can move and fire while time is stopped. Suspended shells resume flight when time restarts.
 - Enable invisibility, enemy markers through walls or a 2–5× movement speed multiplier.
-- Aim at a floor or wall, then select **瞬移至准星** to teleport near your crosshair.
+- Aim at a floor or wall, then select **Teleport to Crosshair** to teleport near your crosshair.
 
-#### Monsters (怪物玩法)
+#### Monsters
 
-- Start a monster brawl or recruit monsters as allies. Select **解除全体招募** to turn recruits hostile again.
-- Choose 2×, 5× or 10×, then select **执行怪物复制** to duplicate enemies. Available space and spawn limits affect the final count.
+- Start a monster brawl or recruit monsters as allies. Select **Dismiss All Allies** to turn recruits hostile again.
+- Choose 2×, 5× or 10×, then select **Duplicate Monsters** to duplicate enemies. Available space and spawn limits affect the final count.
 - Summon Tchernobog, a boosted stone gargoyle or a boosted butcher. Giant and miniature modes scale monster visuals to 3× or 0.1×.
-- Survive endless zombie waves with a kill counter. Clear enemies with **一键清场** or try **一键复活** to revive monsters whose bodies remain on the map.
+- Survive endless zombie waves with a kill counter. Clear enemies with **Clear Enemies** or try **Revive Monsters** to revive monsters whose bodies remain on the map.
 
 #### Controls and retained features
 
@@ -62,6 +62,6 @@ The APK passed signature and resource integrity checks. Testing on physical Andr
 
 - Each duplication adds up to 220 monsters. Zombie reinforcements pause at 120 enemies.
 - Time stop and slow motion cap extra shells at 240 simultaneously. If the game slows down, reduce the volley size or disable zombie waves.
-- **关闭全部强化** disables ongoing boosts. Spawned monsters remain on the map. Toggle flight separately.
+- **Disable All Boosts** disables ongoing boosts. Spawned monsters remain on the map. Toggle flight separately.
 
 [Report an issue](https://github.com/Hokuto2024/Blood-Sandbox/issues) with your phone model, Android version, map number, enabled features and steps to reproduce the problem.
