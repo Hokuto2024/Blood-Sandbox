@@ -1,5 +1,5 @@
-<p align="center">
-  <a href="https://github.com/Hokuto2024/Blood-Sandbox#readme"><kbd>　简体中文　</kbd></a>　<a href="https://github.com/Hokuto2024/Blood-Sandbox/blob/main/README.en.md"><kbd>　English　</kbd></a>
+<p align="right">
+  <a href="https://github.com/Hokuto2024/Blood-Sandbox#readme"><img alt="简体中文" height="28" src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-084298?style=for-the-badge"></a>　<a href="https://github.com/Hokuto2024/Blood-Sandbox/blob/main/README.en.md"><img alt="English" height="28" src="https://img.shields.io/badge/English-0969DA?style=for-the-badge"></a>
 </p>
 
 <p align="center">
